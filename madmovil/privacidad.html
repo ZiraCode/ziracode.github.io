@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · MadMovil</title>
+  <meta name="description" content="Política de privacidad de la app Android MadMovil: sin anuncios, sin analítica, sin cuentas; ubicación solo cuando pides las paradas cercanas.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="tarjeta">
+    <p class="idiomas"><a href="privacy.html" hreflang="en" lang="en">English</a></p>
+
+    <h1>Política de privacidad</h1>
+    <p class="meta">
+      Aplicación: <strong>MadMovil</strong> (com.ziracode.madmovil)<br>
+      Editor: ZiraCode<br>
+      Última actualización: 15 de diciembre de 2026
+    </p>
+
+    <h2>Resumen</h2>
+    <p>MadMovil muestra el transporte público de Madrid en tiempo real.
+    <strong>No tiene anuncios, ni analítica, ni rastreadores, ni cuentas de
+    usuario</strong>, y no incluye Google Play Services ni Firebase. Tus
+    favoritos y ajustes se quedan en tu móvil. La app solo se conecta a los
+    servidores de MadMovil y, cuando creas un código de sincronización, a la
+    comprobación anti-bots que se explica más abajo.</p>
+
+    <h2>Con quién habla la app</h2>
+    <ul>
+      <li><strong>api.madmovil.es</strong>: el API de MadMovil, que devuelve
+      llegadas, horarios, líneas, paradas y precios. Las peticiones llevan el
+      nombre y la versión de la app y un identificador diario (ver más
+      abajo).</li>
+      <li><strong>tiles.madmovil.es</strong>: las teselas del mapa. Estas
+      peticiones solo llevan el nombre y la versión de la app.</li>
+      <li><strong>Cloudflare Turnstile</strong> (challenges.cloudflare.com),
+      solo al crear un código de sincronización: una comprobación anti-bots
+      rápida en una página de madmovil.es. Sus cookies y su almacenamiento se
+      borran al terminar.</li>
+    </ul>
+    <p>Todas las conexiones usan HTTPS. Los servidores de MadMovil funcionan
+    sobre Cloudflare, que trata de forma automatizada y temporal tu dirección IP
+    y los datos básicos de la petición para enrutar el tráfico, prevenir abusos
+    y limitar peticiones excesivas, como en cualquier servicio web. El detalle
+    del lado del servidor está en la
+    <a href="https://www.madmovil.es/privacidad">política de privacidad de
+    madmovil.es</a>.</p>
+    <p>Los enlaces que abres desde la app (la web, las páginas oficiales de
+    precios, compartir una parada) se abren en tu navegador o en la app que
+    elijas.</p>
+
+    <h2>Ubicación</h2>
+    <p>La app pide tu ubicación <strong>solo cuando pulsas</strong> "Usar mi
+    ubicación" (paradas cercanas o el mapa); nunca al abrirse y nunca en
+    segundo plano. Basta con la ubicación aproximada. Para encontrar las paradas
+    cercanas, las coordenadas se envían al API de MadMovil con esa petición;
+    <strong>no se guardan</strong> ni en el móvil ni en el servidor. Mientras el
+    mapa de una parada está a la vista, y solo si ya diste el permiso, tu
+    posición se dibuja en el mapa y sirve para decir a qué distancia está la
+    parada; esa posición no sale del móvil. Puedes retirar el permiso cuando
+    quieras en los ajustes del sistema.</p>
+
+    <h2>Identificador diario</h2>
+    <p>Las peticiones al API llevan un identificador aleatorio que la app
+    <strong>cambia cada día</strong>. No está ligado a ti, a tu móvil ni a
+    ninguna cuenta, y solo sirve para repartir con justicia la cuota del API
+    entre dispositivos.</p>
+
+    <h2>Favoritos y ajustes</h2>
+    <p>Tus paradas favoritas, las búsquedas recientes, el tema y las paradas de
+    tus widgets se guardan <strong>solo en tu móvil</strong>. Quedan fuera de las
+    copias de seguridad en la nube; la transferencia directa de móvil a móvil de
+    Android (Android 12 y posteriores) puede copiar tus favoritos al estrenar
+    móvil. Puedes exportarlos a un archivo, que guardas donde quieras, y borrar
+    las búsquedas recientes en Ajustes → Privacidad.</p>
+
+    <h2>Sincronización de favoritos (opcional)</h2>
+    <p>Si la activas, tus favoritos se <strong>cifran en el móvil</strong>
+    (AES-GCM) con una clave derivada de tu código de sincronización de 24
+    caracteres, y en el servidor de MadMovil solo se guarda la copia cifrada,
+    identificada por un valor derivado del código que no se puede revertir. Ni
+    el código ni la clave salen de tus dispositivos, así que nadie puede leer
+    tus favoritos sin el código. La copia se borra sola tras 6 meses sin
+    sincronizar, y puedes borrarla cuando quieras con "Borrar copia remota" en
+    Ajustes.</p>
+
+    <h2>Avisos de llegada</h2>
+    <p>Cuando pones un aviso, la app sigue consultando las llegadas de esa
+    parada mientras el aviso está activo (60 minutos como mucho), con una
+    notificación que muestra la cuenta atrás. Los avisos se guardan solo en el
+    móvil.</p>
+
+    <h2>Permisos que usa la app</h2>
+    <ul>
+      <li><strong>Internet y estado de la red</strong>: obtener las llegadas y
+      el mapa, y avisar cuando no hay conexión.</li>
+      <li><strong>Ubicación (aproximada o precisa)</strong>: paradas cercanas y
+      tu posición en el mapa, solo cuando las pides.</li>
+      <li><strong>Notificaciones</strong>: el aviso de llegada y su cuenta
+      atrás.</li>
+      <li><strong>Servicio en primer plano y mantener activo</strong>: que el
+      aviso de llegada siga funcionando con la pantalla apagada mientras está
+      activo.</li>
+    </ul>
+
+    <h2>Menores</h2>
+    <p>La app no está dirigida a menores de 14 años, y no recoge datos
+    personales de ningún usuario.</p>
+
+    <h2>Cambios en esta política</h2>
+    <p>Si esta política cambia, se publicará en esta misma página con la fecha
+    de revisión actualizada.</p>
+
+    <h2>Contacto</h2>
+    <p>¿Dudas sobre privacidad? Escribe a
+    <a href="mailto:ziracodegit@gmail.com">ziracodegit@gmail.com</a>.
+    El código fuente de la app es público:
+    <a href="https://github.com/ZiraCode/madmovil_android">github.com/ZiraCode/madmovil_android</a>.</p>
+  </main>
+  <footer>© 2026 ZiraCode · <a href="../index.html">Inicio</a></footer>
+</body>
+</html>

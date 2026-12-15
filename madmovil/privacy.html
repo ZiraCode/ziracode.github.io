@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · MadMovil</title>
+  <meta name="description" content="Privacy policy for the MadMovil Android app: no ads, no analytics, no accounts; location only when you ask for nearby stops.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="tarjeta">
+    <p class="idiomas"><a href="privacidad.html" hreflang="es" lang="es">Español</a></p>
+
+    <h1>Privacy policy</h1>
+    <p class="meta">
+      Application: <strong>MadMovil</strong> (com.ziracode.madmovil)<br>
+      Publisher: ZiraCode<br>
+      Last updated: December 15, 2026
+    </p>
+
+    <h2>Summary</h2>
+    <p>MadMovil shows Madrid's public transport in real time. It has <strong>no
+    ads, no analytics, no trackers and no user accounts</strong>, and it does not
+    include Google Play Services or Firebase. Your favourites and settings stay
+    on your phone. The app only connects to MadMovil's own servers and, when you
+    create a sync code, to the anti-bot check described below.</p>
+
+    <h2>Who the app talks to</h2>
+    <ul>
+      <li><strong>api.madmovil.es</strong>: the MadMovil API, which returns
+      arrivals, timetables, lines, stops and fares. Requests carry the app name
+      and version and a daily identifier (see below).</li>
+      <li><strong>tiles.madmovil.es</strong>: the map tiles. These requests
+      carry only the app name and version.</li>
+      <li><strong>Cloudflare Turnstile</strong> (challenges.cloudflare.com),
+      only when you create a sync code: a quick anti-bot check on a page of
+      madmovil.es. Its cookies and storage are deleted when the check
+      ends.</li>
+    </ul>
+    <p>All connections use HTTPS. The MadMovil servers run on Cloudflare,
+    which processes your IP address and basic request data automatically and
+    temporarily to route traffic, prevent abuse and limit excessive requests,
+    as with any web service. The server-side details are in the
+    <a href="https://www.madmovil.es/privacidad">madmovil.es privacy
+    policy</a> (in Spanish).</p>
+    <p>Links you open from the app (the website, official fare pages,
+    sharing a stop) open in your own browser or the app you choose.</p>
+
+    <h2>Location</h2>
+    <p>The app asks for your location <strong>only when you tap</strong>
+    "Use my location" (nearby stops or the map); never when it starts and never
+    in the background. Approximate location is enough. To find nearby stops the
+    coordinates are sent to the MadMovil API with that request; they are
+    <strong>not stored</strong> on the phone or on the server. While a stop's
+    map is on screen, and only if you already granted the permission, your
+    position is shown on the map and used to tell how far the stop is; that
+    position never leaves the phone. You can revoke the permission at any time
+    in the system settings.</p>
+
+    <h2>Daily identifier</h2>
+    <p>Requests to the API carry a random identifier that the app
+    <strong>replaces every day</strong>. It is not linked to you, your phone or
+    any account, and it is only used to share the API quota fairly between
+    devices.</p>
+
+    <h2>Favourites and settings</h2>
+    <p>Your favourite stops, recent searches, theme and the stops of your
+    widgets are stored <strong>on your phone only</strong>. They are excluded
+    from cloud backups; Android's direct device-to-device transfer (Android 12
+    and later) can copy your favourites when you set up a new phone. You can
+    export them to a file, which you save wherever you choose, and clear your
+    recent searches in Settings → Privacy.</p>
+
+    <h2>Favourites sync (optional)</h2>
+    <p>If you turn it on, your favourites are <strong>encrypted on the phone</strong>
+    (AES-GCM) with a key derived from your 24-character sync code, and only the
+    encrypted copy is stored on the MadMovil server, under a value derived from
+    the code that cannot be reversed. Neither the code nor the key leave your
+    devices, so nobody can read your favourites without the code. The copy
+    deletes itself after 6 months without syncing, and you can delete it at any
+    time with "Delete remote copy" in Settings.</p>
+
+    <h2>Arrival alerts</h2>
+    <p>When you set an alert, the app keeps checking that stop's arrivals while
+    the alert is active (at most 60 minutes), with a notification that shows the
+    countdown. Alerts are stored on the phone only.</p>
+
+    <h2>Permissions used by the app</h2>
+    <ul>
+      <li><strong>Internet and network state</strong>: get the arrivals and the
+      map, and show when you are offline.</li>
+      <li><strong>Location (approximate or precise)</strong>: nearby stops and
+      your position on the map, only when you ask for them.</li>
+      <li><strong>Notifications</strong>: the arrival alert and its
+      countdown.</li>
+      <li><strong>Foreground service and wake lock</strong>: keep the arrival
+      alert working with the screen off while it is active.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children under 14, and it does not collect
+    personal data from any user.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, it will be published on this same page with an
+    updated revision date.</p>
+
+    <h2>Contact</h2>
+    <p>Privacy questions? Write to
+    <a href="mailto:ziracodegit@gmail.com">ziracodegit@gmail.com</a>.
+    The source code of the app is public:
+    <a href="https://github.com/ZiraCode/madmovil_android">github.com/ZiraCode/madmovil_android</a>.</p>
+  </main>
+  <footer>© 2026 ZiraCode · <a href="../index.html">Home</a></footer>
+</body>
+</html>
