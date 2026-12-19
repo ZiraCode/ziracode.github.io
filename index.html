@@ -13,6 +13,19 @@
   <meta property="og:url" content="https://ziracode.github.io/">
   <meta property="og:locale" content="es_ES">
   <link rel="canonical" href="https://ziracode.github.io/">
+  <link rel="alternate" hreflang="es" href="https://ziracode.github.io/">
+  <link rel="alternate" hreflang="en" href="https://ziracode.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://ziracode.github.io/en/">
+  <script>
+    /* Idioma: si el navegador no está en español, mostrar la versión en inglés.
+       No guarda nada: solo lee la preferencia de idioma del navegador. */
+    (function () {
+      if (/[?&]lang=es\b/.test(location.search)) return;
+      var l = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < l.length; i++) if (/^es(-|$)/i.test(l[i])) return;
+      location.replace("en/" + location.hash);
+    })();
+  </script>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="home.css">
 </head>
@@ -21,7 +34,7 @@
 
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
-      <a class="marca" href="./" aria-label="ZiraCode, inicio">
+      <a class="marca" href="#" aria-label="ZiraCode, inicio">
         <img src="img/favicon.svg" alt="" width="32" height="32">
         <span>ZiraCode</span>
       </a>
@@ -31,6 +44,7 @@
           <li><a href="#proyectos">Proyectos</a></li>
           <li><a href="#ia">Hecho con IA</a></li>
           <li><a href="#contacto">Contacto</a></li>
+          <li><a class="idioma" href="en/" hreflang="en" lang="en">English</a></li>
         </ul>
       </nav>
     </div>
