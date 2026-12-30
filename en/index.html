@@ -12,11 +12,13 @@
   <meta property="og:description" content="Free, open source, accessible apps with no tracking.">
   <meta property="og:url" content="https://ziracode.github.io/en/">
   <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://ziracode.github.io/img/ziracode.png">
   <link rel="canonical" href="https://ziracode.github.io/en/">
   <link rel="alternate" hreflang="es" href="https://ziracode.github.io/">
   <link rel="alternate" hreflang="en" href="https://ziracode.github.io/en/">
   <link rel="alternate" hreflang="x-default" href="https://ziracode.github.io/en/">
   <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="stylesheet" href="../home.css">
 </head>
 <body>
@@ -25,7 +27,10 @@
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
       <a class="marca" href="#" aria-label="ZiraCode, home">
-        <img src="../img/favicon.svg" alt="" width="32" height="32">
+        <picture>
+          <source srcset="../img/logo-oscuro.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-claro.svg" alt="" width="46" height="46" class="marca__logo">
+        </picture>
         <span>ZiraCode</span>
       </a>
       <nav aria-label="Main">
